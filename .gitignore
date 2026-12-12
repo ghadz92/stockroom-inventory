@@ -1,0 +1,10 @@
+.env
+writable/*.db
+writable/*.db.*
+writable/logs/*
+writable/session/*
+writable/cache/*
+writable/debugbar/*
+writable/uploads/*
+!writable/**/index.html
+!writable/**/.htaccess
